@@ -4,6 +4,8 @@ The below lists each function as it was in version `0.1.0`, followed by it's rep
 
 This fuction list is by no means exhaustive. The functions list only covers the main business logic of the plugin. If you were diving deeper than that, it's assumed you can search the codebase to find the replacement you need. All of the filters and actions should be covered. If nothing else, you can just turn on `WP_DEBUG` and let it tell you what to do.
 
+**NOTE:** All deprecated functions, filters, and actions are targeted for removal in version 1.3.0. See [Issue #7](https://github.com/thebrandonallen/bp-block-users/issues/7)
+
 ## Deprecated Functions
 
 ### tba_bp_block_user( $user_id = 0, $length = 0, $unit = 'indefintely' )
